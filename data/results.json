@@ -216,6 +216,21 @@
    "state": "applied",
    "winner": "home"
   },
+  "13686a96-21f2-4215-ae2d-9b40cf83e721": {
+   "awayMp": "45de60b9-6cc7-4734-8fdf-8e4d28d5cedc",
+   "awayScore": 49,
+   "date": "2026-12-12",
+   "forfeit": false,
+   "gameId": "id26-x076",
+   "gameType": "tournament",
+   "homeMp": "5b4f3e89-6e84-4234-a70d-6496367fd65a",
+   "homeScore": 40,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "14225c4f-7ef8-44c9-9052-79ac6bd2f5cf": {
    "awayMp": "95a0d20d-4a7b-4b89-9a24-b4e27d0fbe77",
    "awayScore": 63,
@@ -1232,6 +1247,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "497f7d9d-7d05-4885-bb70-c21760e6ec39": {
+   "awayMp": "b89cb384-4998-4ce4-965c-fca55ca77c0b",
+   "awayScore": 40,
+   "date": "2026-12-12",
+   "forfeit": false,
+   "gameId": "id26-0223",
+   "homeMp": "d4749729-65f7-4ba0-8e7d-cbbde23b2f88",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "498e78e9-d292-4b16-ad63-7d2756da5bf8": {
    "awayMp": "3e9c3d70-a6cb-42c4-97cf-ba73721edd86",
