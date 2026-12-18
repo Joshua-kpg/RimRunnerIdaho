@@ -3111,6 +3111,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "84dcde43-cadc-4ae1-bc2a-aaad4b8351c8": {
+   "awayMp": "45de60b9-6cc7-4734-8fdf-8e4d28d5cedc",
+   "awayScore": 67,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "id26-0374",
+   "homeMp": "94fe0dbe-c765-4912-8aff-a09a5343a21d",
+   "homeScore": 48,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "8515fdb1-87e1-41f0-ac43-1fb983acc5c7": {
    "awayMp": "c44c00d4-acfd-4da8-bc1b-170bf13a76cc",
    "awayScore": 70,
@@ -3764,12 +3777,12 @@
   },
   "9c2b5f84-917f-47dc-ae5c-b1d6a5fb5b3a": {
    "awayMp": "a1aec561-77ef-4c65-a354-e57eb69f74af",
-   "awayScore": 1,
+   "awayScore": 47,
    "date": "2026-12-17",
    "forfeit": false,
    "gameId": "id26-0379",
    "homeMp": "f44aae92-fb14-465b-8d13-9cc8038b83ef",
-   "homeScore": 97,
+   "homeScore": 57,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4053,6 +4066,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "a6dd9018-9757-40cc-8f09-cc47a9cb6c5e": {
+   "awayMp": "21ea0f5c-9eb5-443e-8185-773e73546d79",
+   "awayScore": 57,
+   "date": "2026-12-17",
+   "forfeit": false,
+   "gameId": "id26-0382",
+   "homeMp": "ea7556e6-2e7e-4dad-9427-82e6b989d40d",
+   "homeScore": 41,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "a7150f2c-f719-4128-acbc-5db5be8c462f": {
    "awayMp": "d28837fd-243e-4128-8fcb-eaa3e046b528",
    "awayScore": 43,
@@ -4291,6 +4317,18 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "away"
+  },
+  "b44d8f02-6cc4-487f-84ca-1983581264ca": {
+   "awayMp": "bf954793-e490-4cae-a52c-ff978183ee9d",
+   "awayScore": 73,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "homeMp": "f18c2e0d-8289-4a8b-a0f8-b610a60eb779",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "away"
   },
   "b50d3116-7983-48ea-9d2b-fe350b0cc801": {
