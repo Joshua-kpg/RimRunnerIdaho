@@ -1,6 +1,18 @@
 {
  "about": "RimRunnerIdaho 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "0004ef8a-55ac-4b69-8c31-f7f01ddb9a8e": {
+   "awayMp": "da363e5f-4acc-49cc-94a1-a8253ef3522b",
+   "awayScore": 53,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "homeMp": "89c3c2f2-7adc-4b39-9391-7b73ec069794",
+   "homeScore": 83,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "0010b08f-1d7c-465b-89cc-48ac9e4bae6d": {
    "awayMp": "b1489d4b-3fb8-49ea-90be-ef348567b2b4",
    "awayScore": 80,
@@ -4457,6 +4469,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "96c19894-7ef5-48f9-90ea-2e6f2cd7e11e": {
+   "awayMp": "63e46b29-ec95-4b0b-a97b-a774c23ec100",
+   "awayScore": 69,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "homeMp": "65ef8aa7-1a9d-4fab-9d7c-0374339ab1fe",
+   "homeScore": 63,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "975cfa00-c81c-4563-857c-afadd71d85d9": {
    "awayMp": "0f2471af-0100-46a8-9bda-4057f0e2c92a",
    "awayScore": 3,
@@ -4655,6 +4679,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "9c07af10-c694-4856-9c88-be46c92446d8": {
+   "awayMp": "94fe0dbe-c765-4912-8aff-a09a5343a21d",
+   "awayScore": 67,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "homeMp": "9f3d2f9d-a0a5-416e-bacf-cee3b8eca4b2",
+   "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "9c08b343-77bc-4512-827e-77a865eb8829": {
    "awayMp": "b1489d4b-3fb8-49ea-90be-ef348567b2b4",
