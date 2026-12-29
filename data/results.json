@@ -3242,11 +3242,11 @@
   },
   "6a85660e-c79e-4a4f-995d-39a63a0a7acd": {
    "awayMp": "a54d5977-bba7-496c-ac92-7aecc21b7851",
-   "awayScore": 43,
+   "awayScore": 41,
    "date": "2026-12-28",
    "forfeit": false,
    "homeMp": "2016252b-6b7f-4cec-9cfa-a9584916faa6",
-   "homeScore": 54,
+   "homeScore": 55,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
@@ -3587,6 +3587,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "home"
+  },
+  "76e84508-3631-479d-bf7e-cac39fc3d3d5": {
+   "awayMp": "93d9f99c-a039-4d24-9414-2c84cc84f8ef",
+   "awayScore": 46,
+   "date": "2026-12-29",
+   "forfeit": false,
+   "gameId": "id26-x017",
+   "gameType": "tournament",
+   "homeMp": "8c1dcc12-144b-455b-bd2c-eb446f066a0a",
+   "homeScore": 58,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "home"
   },
   "774f307c-e925-446b-8b8b-b9ee88866b33": {
@@ -6511,6 +6526,18 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "cdd10f56-01a2-4c1e-a190-486f1cb7bb03": {
+   "awayMp": "3275e0c2-67c7-4084-ab77-cf3d52a2a622",
+   "awayScore": 43,
+   "date": "2026-12-29",
+   "forfeit": false,
+   "homeMp": "b911da05-7e2b-47be-81c4-c8e0e235474a",
+   "homeScore": 74,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "ce3bf31f-8986-4763-8598-91caa5a1905f": {
    "awayMp": "a181042a-dd9f-4894-989b-e6fba3bbc7ee",
    "awayScore": 56,
@@ -6779,16 +6806,16 @@
   },
   "da19e250-144f-4b92-969a-1bb2caeba287": {
    "awayMp": "16c9bc62-9788-4e3e-8b85-5b8a58d00b98",
-   "awayScore": 66,
+   "awayScore": 84,
    "date": "2026-12-28",
    "forfeit": false,
    "gameId": "id26-0458",
    "homeMp": "e66ef792-1722-47e2-8b96-547730e3635a",
-   "homeScore": 84,
+   "homeScore": 66,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
-   "winner": "home"
+   "winner": "away"
   },
   "da3889f5-9111-4e02-8f99-3d41b8a7aa6d": {
    "awayMp": "1753e34a-ba1d-4c3c-90cd-4ba4f0f2cc31",
